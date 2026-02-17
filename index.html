@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce</title>
+
+    <!-- icon -->
+    <link rel="icon" href="assets/head-icon.png">
+
+    <!-- css -->
+    <link rel="stylesheet" href="src/output.css">
+
+    <!--remix icon-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+        integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <!-- navbar  -->
+    <section class="">
+        <header class="relative px-4 py-6 flex justify-between items-center bg-white
+        lg:flex lg:py-0">
+            <a href="#" id="menu" class="relative uppercase text-xs group lg:hidden">
+                <i class="ri-menu-line text-2xl"></i>
+                <span class="underline-nav"></span></a>
+
+            <!--navbar 1-->
+            <nav id="navbar" class="absolute items-center hidden flex flex-col bg-white top-0 left-0 right-0 py-5 px-3 gap-y-3 z-10
+            lg:flex lg:flex-row lg:bg-transparent lg:z-0 lg:relative lg:gap-x-6 lg:uppercase lg:text-xs">
+                <a href="#" class="text-2xl lg:hidden">
+                    <i class="ri-close-line inline-block transition-transform duration-700 hover:rotate-180"></i>
+                </a>
+                <img src="assets/logo-kiri.png" class="w-27 lg:hidden" alt="">
+                <a href="#home" class="relative group">Home <span class="underline-nav"></span></a>
+                <a href="#about" class="relative group">About <span class="underline-nav"></span></a>
+                <a href="#news" class="relative group">News <span class="underline-nav"></span></a>
+                <a href="#promo" class="relative group">Promo <span class="underline-nav"></span></a>
+                <a href="#kpi" class="relative group">Ngopi <span class="underline-nav"></span></a>
+                <a href="login.html" class="relative group">Login <span class="underline-nav"></span></a>
+            </nav>
+
+            <img src="assets/logo-kiri.png" class="w-25 items-center" alt="">
+        </header>
+        <!-- hero image -->
+        <div class="relative">
+            <!-- img mobile -->
+            <div class="md:min-h-screen lg:hidden">
+                <img src="assets/hero.png" alt="">
+            </div>
+            <!-- img dekstop -->
+            <div class=" hidden lg:flex" id="home">
+                <img src="assets/hero-dekstop.png" alt="">
+            </div>
+            <h1 class="font-bold mt-40 text-2xl text-center pt-6 gap-3 border-t-1 border-t-black">Kopi Kenangan stands for Coffee Memories.</h1>
+        </div>
+    </section>
+
+    <!-- CEO-sec -->
+    <section class="relative mt-5 px-4 py-20" id="about"> 
+    <div class="relative mx-auto">
+    <div class="flex flex-col md:flex-row items-center">
+        <div class="w-90 md:w-2/3 relative">
+            <!-- CEO img -->
+        <img src="assets/cofounder-img.png" alt="CEO" class="w-full lg:w-120 lg:flex lg:justify-center lg:mx-23">
+        </div>
+
+        <div class="bg-gray-200 p-8 md:absolute md:right-0 md:w-1/2 shadow-xl border-l-4 border-white lg:w-2xl lg:mx-27">
+        <p class="text-xl md:text-2xl font-medium text-gray-800 leading-relaxed">
+            “At Kopi Kenangan, our dream is to serve high quality coffee, made with te freshest local ingredients to customers across Indonesia – and the rest of the world.”</p>
+        <div class="mt-6">
+            <p class="font-semibold text-lg text-gray-900">— Edward Tirtanata CEO and Founder</p>
+        </div>
+        </div>
+
+    </div>
+    </div>    
+    </section>
+
+    <!-- NEWS -->
+    <section class="py-16" id="news">
+    <h1 class="uppercase font-bold text-xl text-center mb-14 lg:font-bold lg:text-3xl">News</h1>
+    <div>
+    <div class="max-w-6xl items-center mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 px-6">
+        <!-- Halal Certification -->
+        <div class="flex flex-col items-center text-center md:mt-6">
+        <img src="assets/logo-halal.png" alt="" class="mb-6 w-24 lg:w-50">
+        <h2 class="font-bold text-sm mb-4 lg:text-base">Halal Certification</h2>
+        <p class="text-sm leading-relaxed lg:text-base">Grab-and-go coffee chain Kopi Kenangan strengthen its commitment to serve the best quality product and become the first Kopi Susu Kekinian to obtain Halal Certification from Majelis Ulama Indonesia</p>
+        </div>
+        <!-- World Best Brand -->
+        <div class="flex flex-col items-center text-center">
+        <img src="assets/best-brand-logo.png" alt="" class="mb-6 w-24 lg:w-50">
+        <h2 class="font-bold text-sm mb-4 lg:text-base">WORLD BEST BRAND WINNER 2020</h2>
+        <p class="text-sm leading-relaxed lg:text-base">Kopi Kenangan has been appointed as the only Brand of The Year winner in the Café Chain category from Indonesia by The World Branding Awards.</p>
+        </div>
+        <!-- Coffee Journey -->
+        <div class="flex flex-col items-center text-center">
+        <img src="assets/expresso-logo.png" alt="" class="mb-6 w-24 lg:w-50">
+        <h2 class="font-bold text-sm mb-4 lg:text-base">COFFEE JOURNEY</h2>
+        <p class="text-sm leading-relaxed lg:text-base">At Kopi Kenangan, we make sure you have the best coffee experience. We work relentlessly to guarantee we deliver on our promise.</p>
+        </div>
+    </div>
+    <div class="mt-20 mx-auto">
+        <button class="mt-20 mb-30 mx-auto block bg-transparent border-2 border-black px-15 font-bold py-2 hover:text-white hover:bg-black transition-all duration-500 rounded-full">Learn More</button>
+    </div>
+    </div>
+    </section>
+
+    <!-- promo -->
+     <section class="min-h-screen mt-6 px-4 py-6" id="promo">
+        <div class="">
+        <div class="items-center">
+        <h1 class="uppercase font-bold text-xl text-center lg:font-bold lg:text-3xl">promo of the month</h1>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 place-items-center gap-6 mt-6 lg:flex lg:justify-center">
+        <div class="mt-5 items-center">
+            <img class="w-120 px-9 py-9 gap-y-3 gap-x-3 md:w-200 lg:w-150 lg:gap-x-0.5" src="assets/promo.png" alt="">
+        </div>
+        <div class="mt-1 items-center">
+            <img class="w-120 px-9 gap-y-3 gap-x-3 md:w-220 lg:w-150 lg:gap-x-0.5" src="assets/promo-2.png" alt="">
+        </div>
+        </div>
+        <div class="items-center">
+        <h1 class="uppercase font-bold text-xl text-center mt-8 lg:font-bold lg:text-3xl">Beli di Sini</h1>
+        </div>
+        <div class="mt-5 flex justify-between px-8 py-8 items-center md:justify-center md:gap-10 md:px-8 md:py-8">
+            <button class="bg-black font-medium text-white px-10 py-3 rounded-full text-lg hover:bg-[#3b3b3b] transition">Outlet Terdekat</button>
+            <button class="bg-black font-medium text-white px-10 py-1 leading-tight rounded-full text-lg hover:bg-[#3b3b3b] transition">Aplikasi Kopi<br>Kenangan</button>
+        </div>
+        </div>
+     </section>
+
+    <!-- img -->
+    <section class="md:w-full md:px-6 md:py-10" id="kpi">
+        <div class="grid grid-cols-2 md:grid-cols-3 place-items-center lg:grid-cols-3 lg:w-4xl lg:mx-auto">
+        <div class="px-4 py-4">
+            <img src="assets/img-1.png"alt="">
+        </div>
+        <div class="px-4 py-4">
+            <img src="assets/img-2.png"alt="">
+        </div>
+        <div class="px-4 py-4">
+            <img src="assets/img-3.png"alt="">
+        </div>
+        <div class="px-4 py-4">
+            <img src="assets/img-4.png"alt="">
+        </div>
+        <div class="px-4 py-4">
+            <img src="assets/img-5.png"alt="">
+        </div>
+        <div class="px-4 py-4">
+            <img src="assets/img-6.png"alt="">
+        </div>
+        <div class="px-4 py-4">
+            <img src="assets/img-7.png"alt="">
+        </div>
+        <div class="px-4 py-4">
+            <img src="assets/img-8.png"alt="">
+        </div>
+        </div>
+        <div class="text-center items-center">
+        <p class="underline mb-10 mt-6 mx-auto font-semibold text-sm text-center pb-2 lg:font-bold">Follow Us @Kopikenangan.id</p>
+        </div>
+     </section>
+
+     <!-- footer -->
+    <footer class="bg-black text-white px-6 py-20">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 gap-14 lg:grid-cols-3 lg:gap-20">
+        <div class="flex flex-col gap-6 mx-auto md:left-0">
+        <div class="flex items-center gap-6">
+            <img src="assets/best-putih.png" class="w-28" alt="">
+            <img src="assets/halal-putih.png" class="w-32" alt="">
+        </div>
+        <p class="text-sm">Hak Cipta ©2020 <span class="font-semibold">PT Bumi Berkah Boga</span></p>
+        </div>
+        <div class="flex flex-col gap-6">
+        <h1 class="uppercase underline font-semibold text-lg">OUR LOCATION</h1>
+        <p class="text-sm leading-relaxed max-w-md">Kenangan Office. Plaza Blok M, lantai 7. Jl. Bulungan No.76, RT.6/RW.6, Kramat Pela, Kec. Kby. Baru, Kota Jakarta Selatan, DKI Jakarta 12130</p>
+        <img src="assets/map.dekstop.png" class="w-full max-w-md" alt="">
+        </div>
+        <div class="flex flex-col gap-10 text-right lg:text-left">
+        <h1 class="font-bold text-lg">Curhat Yuk 081-7075-6865 <br>
+            <span class="font-normal text-sm">Whatsapp Chat Only</span>
+        </h1>
+
+        <div class="text-sm space-y-2">
+            <p class="font-semibold">Consumer Complaints Service Contact Information</p>
+            <p>Directorate General of Consumer Protection and Trade Compliance,Ministry of Trade of the Republic of Indonesia</p>
+            <p>Whatsapp Diktjen PKTN: 0853-1111-1010</p>
+        </div>
+        </div>
+
+        <div>
+            <a class="underline flex justify-end lg:mx-320 lg:mt-0" href="login.html">Login</a>
+        </div>
+
+    </div>
+    </footer>
+
+
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

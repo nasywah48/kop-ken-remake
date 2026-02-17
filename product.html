@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product</title>
+
+    <!-- icon -->
+    <link rel="icon" href="assets/head-icon.png">
+
+    <!-- css -->
+    <link rel="stylesheet" href="src/output.css">
+
+    <!--remix icon-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+        integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <section class="">
+        <header class="relative px-4 py-6 flex justify-between items-center bg-white
+        lg:flex lg:py-0">
+            <a href="#" id="menu" class="relative uppercase text-xs group lg:hidden">
+                <i class="ri-menu-line text-2xl"></i>
+                <span class="underline-nav"></span></a>
+
+            <!--navbar 1-->
+            <nav id="navbar" class="absolute items-center hidden flex flex-col bg-white top-0 left-0 right-0 py-5 px-3 gap-y-3 z-10
+            lg:flex lg:flex-row lg:bg-transparent lg:z-0 lg:relative lg:gap-x-6 lg:uppercase lg:text-xs">
+                <a href="#" class="text-2xl lg:hidden">
+                    <i class="ri-close-line inline-block transition-transform duration-700 hover:rotate-180"></i>
+                </a>
+                <img src="assets/logo-kiri.png" class="w-27 lg:hidden" alt="">
+                <a href="#mhome" class="relative group">Home <span class="underline-nav"></span></a>
+                <a href="index.html#about" class="relative group">About <span class="underline-nav"></span></a>
+                <a href="index.html#news" class="relative group">News <span class="underline-nav"></span></a>
+                <a href="index.html#promo" class="relative group">Promo <span class="underline-nav"></span></a>
+                <a href="index.html#kpi" class="relative group">Ngopi <span class="underline-nav"></span></a>
+            </nav>
+
+            <img src="assets/logo-kiri.png" class="w-25 items-center" alt="">
+        </header>
+        <!-- hero image -->
+        <div class="relative" id="mhome">
+            <!-- img mobile -->
+            <div class="md:min-h-screen lg:hidden w-full mx-auto">
+                <img src="assets/hero-product.png" alt="">
+            </div>
+            <!-- img dekstop -->
+            <div class=" hidden lg:flex">
+                <img src="assets/hero-product.png" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- text -->
+     <section>
+        <div>
+            <h1 class="text-center font-semibold mt-20 lg:mt-20 lg:text-xl ">YUK, BELI SEKARANG!</h1>
+            <div class="text-center mt-5 bg-linear-to-r from-[#B88D4F] via-[#f2e7dc] to-[#B88D4F] px-0.5 py-1 rounded-full text-[#732A14] leading-tight mx-10 md:mx-50 lg:mx-120 lg:mt-10">
+            <h2 class="font-semibold text-xl lg:text-3xl">Klik di sini untuk Promo</h2>
+            <h1 class="font-bold text-xl lg:text-[26px]  lg:font-[800]">Dreamy Choco Series</h1>
+            </div>
+        </div>
+     </section>
+
+     <!-- product -->
+      <section class="mt-20">
+                <!-- product grid -->
+        <div class="grid grid-cols-1 gap-y-4 mt-10 md:grid-cols-2 lg:grid-cols-3">
+            <!-- product 1 -->
+            <div class="group mt-10">
+                <div class="relative overflow-hidden">
+                    <img src="assets/dreamy-1.png" alt=""
+                        class="mx-auto w-40">
+                    <a href="detail.html" class="absolute z-10 bottom-4 right-4 border p-2 bg-transparent opacity-0 group-hover:opacity-100 group-hover:translate-x-0
+                    transition-all duration-500 ease-out translate-x-16 delay-100">
+                        <i class="ri-add-line"></i>
+                    </a>
+                </div>
+                <div class="text-center mt-4">
+                    <p class="text-xl font-semibold mb-2 px-2">Dreamy Choco Orange</p>
+                    <p class="text-l mx-8 font-normal mb-3 ">Perpaduan fresh milk dan cokelat asli Belanda dengan sirup orange</p>
+                </div>
+            </div>
+            <!-- product 2 -->
+            <div class="group mt-10">
+                <div class="relative overflow-hidden">
+                    <img src="assets/dreamy-2.png" alt=""
+                        class="mx-auto w-40">
+                    <a href="detail-2.html" class="absolute z-10 bottom-4 right-4 border p-2 bg-transparent opacity-0 group-hover:opacity-100 group-hover:translate-x-0
+                    transition-all duration-500 ease-out translate-x-16 delay-100">
+                        <i class="ri-add-line"></i>
+                    </a>
+                </div>
+                <div class="text-center mt-4">
+                    <p class="text-xl font-semibold mb-2 px-2">Dreamy Choco Salted Caramel</p>
+                    <p class="text-l mx-8 font-normal mb-3 ">Perpaduan fresh milk dan cokelat asli Belanda dan espresso dengan gula aren dan salted caramel</p>
+                </div>
+            </div>
+            <!-- product 3 -->
+            <div class="group mt-10">
+                <div class="relative overflow-hidden">
+                    <img src="assets/dreamy-3.png" alt=""
+                        class="mx-auto w-40">
+                    <a href="#" class="absolute z-10 bottom-4 right-4 border p-2 bg-transparent opacity-0 group-hover:opacity-100 group-hover:translate-x-0
+                    transition-all duration-500 ease-out translate-x-16 delay-100">
+                        <i class="ri-add-line"></i>
+                    </a>
+                </div>
+                <div class="text-center mt-4">
+                    <p class="text-xl font-semibold mb-2 px-2">Dreamy Salted Caramel Aren Mocha</p>
+                    <p class="text-l mx-8 font-normal mb-3 ">Perpaduan fresh milk dan cokelat asli Belanda dengan salted caramel</p>
+                </div>
+            </div>
+            <!-- product 4 -->
+            <div class="group mt-10">
+                <div class="relative overflow-hidden">
+                    <img src="assets/dreamy-4.png" alt=""
+                        class="mx-auto w-40">
+                    <a href="#" class="absolute z-10 bottom-4 right-4 border p-2 bg-transparent opacity-0 group-hover:opacity-100 group-hover:translate-x-0
+                    transition-all duration-500 ease-out translate-x-16 delay-100">
+                        <i class="ri-add-line"></i>
+                    </a>
+                </div>
+                <div class="text-center mt-4">
+                    <p class="text-xl font-semibold mb-2 px-2">Choco Orange Soft Serve</p>
+                    <p class="text-l mx-8 font-normal mb-3 ">Ice cream cokelat lembut dengan tambahan rasa orange</p>
+                </div>
+            </div>
+            <!-- product 5 -->
+            <div class="group mt-10">
+                <div class="relative overflow-hidden">
+                    <img src="assets/dreamy-6.png" alt=""
+                        class="mx-auto w-50">
+                    <a href="#" class="absolute z-10 bottom-4 right-4 border p-2 bg-transparent opacity-0 group-hover:opacity-100 group-hover:translate-x-0
+                    transition-all duration-500 ease-out translate-x-16 delay-100">
+                        <i class="ri-add-line"></i>
+                    </a>
+                </div>
+                <div class="text-center mt-4">
+                    <p class="text-xl font-semibold mb-2 px-2">Chocolate Milk Bun</p>
+                    <p class="text-l mx-8 font-normal mb-3 ">Milk bun dengan isian krim vanila dan susu vanila tabur</p>
+                </div>
+            </div>
+            <!-- product 6 -->
+            <div class="group mt-10">
+                <div class="relative overflow-hidden">
+                    <img src="assets/dreamy-5.png" alt=""
+                        class="mx-auto w-50">
+                    <a href="#" class="absolute z-10 bottom-4 right-4 border p-2 bg-transparent opacity-0 group-hover:opacity-100 group-hover:translate-x-0
+                    transition-all duration-500 ease-out translate-x-16 delay-100">
+                        <i class="ri-add-line"></i>
+                    </a>
+                </div>
+                <div class="text-center mt-4">
+                    <p class="text-xl font-semibold mb-2 px-2">Vanilla Milk Bun</p>
+                    <p class="text-l mx-8 font-normal mb-3 ">Milk bun dengan isian krim cokelat dan susu cokelat tabur</p>
+                </div>
+            </div>
+        </div>
+      </section>
+
+     <!-- footer -->
+    <footer class="bg-black text-white px-6 py-20">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 gap-14 lg:grid-cols-3 lg:gap-20">
+        <div class="flex flex-col gap-6 mx-auto md:left-0">
+        <div class="flex items-center gap-6">
+            <img src="assets/best-putih.png" class="w-28" alt="">
+            <img src="assets/halal-putih.png" class="w-32" alt="">
+        </div>
+        <p class="text-sm">Hak Cipta ©2020 <span class="font-semibold">PT Bumi Berkah Boga</span></p>
+        </div>
+        <div class="flex flex-col gap-6">
+        <h1 class="uppercase underline font-semibold text-lg">OUR LOCATION</h1>
+        <p class="text-sm leading-relaxed max-w-md">Kenangan Office. Plaza Blok M, lantai 7. Jl. Bulungan No.76, RT.6/RW.6, Kramat Pela, Kec. Kby. Baru, Kota Jakarta Selatan, DKI Jakarta 12130</p>
+        <img src="assets/map.dekstop.png" class="w-full max-w-md" alt="">
+        </div>
+        <div class="flex flex-col gap-10 text-right lg:text-left">
+        <h1 class="font-bold text-lg">Curhat Yuk 081-7075-6865 <br>
+            <span class="font-normal text-sm">Whatsapp Chat Only</span>
+        </h1>
+
+        <div class="text-sm space-y-2">
+            <p class="font-semibold">Consumer Complaints Service Contact Information</p>
+            <p>Directorate General of Consumer Protection and Trade Compliance,Ministry of Trade of the Republic of Indonesia</p>
+            <p>Whatsapp Diktjen PKTN: 0853-1111-1010</p>
+        </div>
+        </div>
+
+    </div>
+    </footer>
+
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

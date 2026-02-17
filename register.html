@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+
+    <!-- icon -->
+    <link rel="icon" href="assets/head-icon.png">
+
+    <!-- css -->
+    <link rel="stylesheet" href="src/output.css">
+
+    <!--remix icon-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+        integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="max-h-screen lg:bg-black"> 
+    <div class="lg:flex lg justify-end">
+    <div class="absolute inset-0 bg-[url('/assets/head-icon.png')] bg-cover bg-center opacity-8 -z-10 bg-no-repeat w-100 h-100 mt-50 md:mx-auto md:w-120 md:h-120 lg:hidden">
+    </div>
+    <section class="">
+        <header class="relative w-40 px-4 mt-5 py-6 flex justify-between items-center bg-transparent mx-auto
+        lg:flex lg:py-0">
+
+            <!--navbar 1-->
+            <nav id="navbar" class="absolute mx-auto hidden flex flex-col bg-transparent top-0 left-0 right-0 py-5 px-3 gap-y-3
+            lg:flex lg:flex-row lg:bg-transparent lg:z-0 lg:relative lg:gap-x-6 lg:uppercase lg:text-xs lg:pt-2 lg:pl-1">
+                <img src="assets/logo-kiri.png" class="relative w-47 -z-100 text-center lg:hidden" alt="">
+                <img src="assets/kopken-putih.png" class="hidden text-center lg:flex lg:left-0 lg:justify-start lg:mx-0.5" alt="">
+            </nav>
+
+            <img src="assets/logo-kiri.png" class="relative w-40 mx-auto mb-10 -z-100 lg:hidden" alt="">
+        </header>
+    </section>
+
+    <section class="lg:mt-20 md:flex md:justify-center">
+        <div class="flex justify-between  items-center">
+        <div class="hidden lg:flex lg:justify-start mt-5">
+            <img src="assets/login-img.png" class="w-98 mr-20 max-h-screen" alt="">
+        </div>
+
+        <div>
+            <div class="mx-6 mb-2 text-center">
+                <h1 class="mt-10 uppercase font-semibold text-xl lg:text-white">welcome! to kopi kenangan</h1>
+                <h2 class="mt-2 uppercase font-semibold lg:text-white">join now!</h2>
+            </div>
+            <div class="text-center">
+            <form class="relative md:grid md:grid-rows-3" action="">
+                <input class="mt-10 border py-2 px-4 rounded-full w-80 pb-2 placeholder:text-xs focus:ring-0 hover:border-[#ce984b] transition-all duration-500 md:mx-auto h-10 lg:text-white" type="text"
+                    placeholder="email address">
+                <input class="mt-5 border py-2 px-4 rounded-full w-80 pb-2 placeholder:text-xs focus:ring-0 hover:border-[#ce984b] transition-all duration-500 md:mx-auto h-10 lg:text-white" type="text"
+                    placeholder="your password"> 
+            </form>
+            </div>
+            <div class="mx-10 mt-10 flex items-center gap-3 md:mx-62">
+            <input type="checkbox"class="w-4 h-4 accent-gray-900">
+            <label class="text-sm text-gray-800 lg:text-white lg:relative">Remember me</label>
+            </div>
+            <div class="text-center mb-20">
+                <a href="product.html">
+                <button class="border mt-10 items-center rounded-full py-2 px-6 border-[#503004] text-[#503004] hover:border-black hover:bg-black hover:text-white transition-all duration-500 lg:text-white lg:border-white lg:hover:text-[#7c5b2d] ">Continue</button>
+                </a>
+            </div>
+        </div>
+        </div>
+    </section>
+
+
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
